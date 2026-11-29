@@ -49,19 +49,28 @@
 
 ---
 
-## 💻 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,javascript&theme=light" alt="Programming languages"/>
-</p>
+ 
+## 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,supabase&theme=light" alt="Frameworks and backend tools"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Development tools"/>
-</p>
+### 💻 Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,html,css,javascript&theme=light" alt="Programming Languages"/>
+
+### ⚡ Frameworks & Backend
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,supabase&theme=light" alt="Frameworks and Backend"/>
+
+### 🔧 Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=light" alt="Development Tools"/>
+
+</div>
+
+---
+
 
 ---
 
@@ -101,7 +110,7 @@
 
 <br/>
 
-### 🔥 Contribution Streak
+### 🔥 Contribution Streak and  Contribution Activity
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=A-T-Nirogini&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub contribution streak"/>
@@ -109,7 +118,7 @@
 
 <br/>
 
-### 🌸 Contribution Activity
+
 
 
 <p align="center">
