@@ -111,8 +111,10 @@
 
 ### 🌸 Contribution Activity
 
+
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=A-T-Nirogini&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true&custom_title=My%20Coding%20Journey" alt="GitHub activity graph"/>
+  <!-- BEGIN ACTIVITY-GRAPH -->
+  <!-- END ACTIVITY-GRAPH -->
 </p>
 
 ---
